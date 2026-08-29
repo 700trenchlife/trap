@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { fontFamily: { display: ["Outfit", "sans-serif"], mono: ["Space Mono", "monospace"] }, colors: { blush: "#ff4f9a", ink: "#0d0710" } } } };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Hotties Trap Phone</title>
+</head>
+<body class="bg-transparent w-screen h-screen flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300 font-display text-white">
+  <main id="app" class="w-[min(92vw,980px)] h-[min(86vh,720px)] overflow-hidden rounded-[2rem] border border-pink-300/20 bg-ink/95 shadow-2xl shadow-pink-950/50 ring-1 ring-black/60 grid grid-cols-[250px_1fr]">
+    <aside class="bg-gradient-to-b from-pink-950/60 to-black/30 border-r border-white/10 p-6 flex flex-col">
+      <div class="flex items-center gap-3 mb-10">
+        <img src="hotties-logo.png" alt="Hotties" class="h-14 w-14 object-contain drop-shadow-[0_0_10px_rgba(255,79,154,0.55)]">
+        <div><p class="font-extrabold tracking-tight text-lg">HOTTIES</p><p class="text-[10px] text-pink-300 font-mono tracking-[.25em]">TRAP NETWORK</p></div>
+      </div>
+      <nav class="space-y-2 text-sm"><button data-tab="dashboard" class="tab w-full text-left px-4 py-3 rounded-xl bg-white/10 text-pink-200">⌂ Dashboard</button><button data-tab="orders" class="tab w-full text-left px-4 py-3 rounded-xl text-white/60 hover:bg-white/5">✦ Active orders</button><button data-tab="inventory" class="tab w-full text-left px-4 py-3 rounded-xl text-white/60 hover:bg-white/5">▦ Inventory</button><button data-tab="settings" class="tab w-full text-left px-4 py-3 rounded-xl text-white/60 hover:bg-white/5">⚙ Settings</button></nav>
+      <div class="mt-auto rounded-2xl bg-pink-500/10 border border-pink-300/10 p-4"><p class="text-[10px] uppercase tracking-widest text-pink-300/70">Network status</p><div class="flex items-center gap-2 mt-2 text-sm"><span class="h-2 w-2 rounded-full bg-emerald-400 shadow-lg shadow-emerald-400/70"></span> Discreet & online</div></div>
+    </aside>
+    <section class="relative p-8 overflow-y-auto"><button id="close" class="absolute right-6 top-5 text-white/40 hover:text-white text-2xl">×</button><header class="flex items-end justify-between mb-7"><div><p class="text-pink-300 text-xs font-mono tracking-widest uppercase">Private line / 09</p><h1 class="text-4xl font-extrabold tracking-tight mt-1">Your empire.</h1></div><button id="request" class="rounded-xl bg-blush px-4 py-2.5 text-sm font-bold text-ink hover:bg-pink-300 transition">Request a deal</button></header><div id="content"></div></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
